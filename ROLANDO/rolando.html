@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" >
+  <link rel="stylesheet" href="./rolando.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Gravitas+One&display=swap');
+</style>
+</head>
+<body>
+  <header class="nav-container">
+    <div class="nav-gauche">
+        <div class="logo">
+      <span>L</span>OGO
+      </div>
+      <nav class="nav-bar">
+        <ul>
+          <li><a href="#">Abaya</a></li>
+          <li><a href="#">Jilbab</a></li>
+          <li><a href="#">Khimar</a></li>
+          <li><a href="#">Niqab</a></li>
+          <li><a href="#">Robe ample</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="nav-droite">
+
+            <div class="search">
+        <input type="search" placeholder="Que recherchez-vous?">
+      </div>
+      <div class="shop">
+<i class="fas fa-shopping-cart"></i>
+<i class="fas fa-search"></i>
+</div>
+
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-left">
+        <h1>Présentation</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero ab, consequatur eligendi animi dolores exercitationem aut necessitatibus, quia, iste minima veniam corporis impedit porro laborum neque quam sint repellendus quisquam rem? Molestiae consequatur ut, at distinctio laudantium dolor labore. Temporibus!</p>
+        <p id="message"></p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolore dolor debitis minus laborum eius cum inventore unde consectetur repellat, ab doloremque ducimus similique facere suscipit obcaecati possimus architecto modi deleniti ullam, tenetur sed nihil numquam molestias? Eaque quo quaerat exercitationem. Expedita omnis minima minus delectus similique vel natus obcaecati debitis nemo. Quam rem eius odit labore repellat, numquam ut repudiandae. Saepe dolorum alias et provident.</p>
+    </div>
+    <div class="hero-right">
+        <img src="./img_drt.png" alt="">
+    </div>
+  </section>
+  <section id="news" class="news">
+    <!--<div class="new">
+        <div class="article">
+           <img src="./aby.jpg" class="slide active" alt="">
+           <img src="./khm.jpg" class="slide" alt="">
+        </div>
+        <div class="accroche">
+            <H2 class="slide active">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus sapiente, adipisci quidem in quo praesentium.</H2>
+            <H2 class="slide">Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet, corrupti? Recusandae consequatur sequi error corrupti mollitia! Voluptates necessitatibus ipsum libero.</H2>
+        </div>
+    </div>-->
+    <div class="section-heading">
+      <h2>Nouvelle <span>Arrivage</span></h2>
+    </div>
+ <div class="swiper news-cont">
+  <div class="swiper-wrapper">
+
+    <div class="swiper-slide box">
+      <img src="./aby.jpg" height="400" alt="">
+      <div class="content"> <a href="#" class="btn">Ajoute panier</a></div>
+    </div>
+
+    <div class="swiper-slide box">
+      <img src="./jlb.webp" height="400" alt="">
+      <div class="content"><a href="#" class="btn">Ajoute panier</a></div>
+    </div>
+
+    <div class="swiper-slide box">
+      <img src="./khm.jpg" height="400" alt="">
+      <div class="content"><a href="#" class="btn">Ajoute panier</a></div>
+    </div>
+
+    <div class="swiper-slide box">
+      <img src="./aby.jpg" height="400" alt="">
+      <div class="content"> <a href="#" class="btn">Ajoute panier</a></div>
+    </div>
+
+    <div class="swiper-slide box">
+      <img src="./jlb.webp" height="400" alt="">
+      <div class="content"><a href="#" class="btn">Ajoute panier</a></div>
+    </div>
+
+    <div class="swiper-slide box">
+      <img src="./khm.jpg" height="400" alt="">
+      <div class="content"><a href="#" class="btn">Ajoute panier</a></div>
+    </div>
+    
+  </div>
+</div>
+
+
+
+  </section>
+
+
+
+  <section class="formulaire">
+    <h2>Formulaire de contact</h2>
+
+    <form action="#">
+          <fieldset>
+      <legend>Nous contacter</legend>
+   
+      <input type="text" placeholder="name"> <br>
+      <label for="radio">Homme</label>
+      <input type="radio" name="sexe" id="radio">
+      <label for="radio">Femme</label>
+      <input type="radio" name="sexe" id="radio"><br>
+      <input type="email" placeholder="e-mail"><br>
+      <textarea name="" placeholder="comm">commentez...!</textarea><br>
+      <label for="checkbox">J'accepte les conditions</label>
+      <input type="checkbox" id="checkbox"><br>
+      <button type="submit">Valider</button>
+       </fieldset>
+    </form>
+  </section>
+  <footer>
+      <div class="rs">
+        <i class="fa-brands fa-snapchat" id="snap"></i>
+        <i class="fa-brands fa-instagram" id="insta"></i>
+        <i class="fa-brands fa-tiktok" id="tik"></i>
+      </div>
+  </footer>
+  
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="./rolando.js"></script>
+</body>
+</html>
